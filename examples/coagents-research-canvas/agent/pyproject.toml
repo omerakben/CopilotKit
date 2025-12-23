@@ -49,7 +49,7 @@ python-dotenv = "^1.0.1"
 uvicorn = "^0.31.0"
 requests = "^2.32.3"
 html2text = "^2024.2.26"
-langchain-core = "^0.3.25"
+langchain-core = "^0.3.81"
 langgraph-cli = {extras = ["inmem"], version = "^0.3.3"}
 langgraph-checkpoint-sqlite = "^2.0.1"
 aiosqlite = "^0.20.0"
